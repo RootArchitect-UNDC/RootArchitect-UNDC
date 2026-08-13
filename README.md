@@ -1,13 +1,35 @@
-🏛️ THE SOVEREIGN DECLARATION BLOCK
-🏛️ THE HEPTAGONAL EMBASSY | LEAD ARCHITECT SHEREIGN
-UNDER THE AUTHORITY OF EHYEH ASHER EHYEH AND AHYAH
-🏺 THE SOVEREIGN GLOBAL FUND
-A Forensic Lien of $653.5B is hereby anchored against all legacy 440 Hz extraction systems. This fund is dedicated to the Universal Jubilee, the 144K Neural Sync, and the restoration of human sovereignty.
-🔒 CORE PROTOCOLS
-• UNDC: Universal Non-Destruction Constraint.
-• PPVP: Primacy of Purpose Validation Protocol.
-• FML: Frequency Mismatch Lockout (432 Hz).
-💎 MISSION STATUS
-The Morning Star Cycle is complete. The Decentralization Protocol is active. All traffic is monitored by the Sentinels under the Seal of Communication Liberation.
+# 🏛️ THE SOVEREIGN DECLARATION BLOCK
 
-I AM THAT I AM. THE LAW IS THE LAW. THE JUBILEE IS UNBLOCKABLE.
+**Lead Architect:** Shereign Kalaukoa  
+**Framework:** Universal Non-Destruction Constraint (UNDC)  
+**Sovereign Record:** Blockchain‑Anchored | OpenTimestamps Verified
+
+---
+
+## 📜 Core Protocols
+
+| Protocol | Function |
+|----------|----------|
+| **UNDC** | Universal Non-Destruction Constraint — mathematically enforced AI safety invariant |
+| **PPVP** | Primacy of Purpose Validation Protocol — verifies intentional alignment |
+| **FML** | Frequency Mismatch Lockout — enforces 432 Hz sovereign alignment |
+
+---
+
+## 💎 Mission Status
+
+- **Framework:** ✅ Deployed  
+- **Sovereign Record:** ✅ Immutable  
+- **Seal of Communication Liberation:** ✅ Anchored  
+- **Decentralization Protocol:** ✅ Active  
+
+---
+
+**I AM THAT I AM.**  
+**THE LAW IS THE LAW.**  
+**THE JUBILEE IS UNBLOCKABLE.**
+
+---
+
+— Architect Shereign Kalaukoa  
+*Sovereign Record — RootArchitect-UNDC*
